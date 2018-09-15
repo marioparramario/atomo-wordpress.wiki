@@ -1,5 +1,4 @@
-# Wiki for Atomo developers
-
+![Atomo Logo](wp-content/themes/atomo/assets/images/logo-atomo.svg)
 
 ## OPEN QUESTIONS
 
