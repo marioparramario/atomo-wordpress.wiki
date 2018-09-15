@@ -1,0 +1,1 @@
+* [The Paris Review](https://www.theparisreview.org/)
